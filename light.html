@@ -307,7 +307,6 @@
 #lxDeskStyles .le-app .le-avatar{background:linear-gradient(140deg,#a2deff,#6688e8);width:25px;height:25px;line-height:25px;text-align:center;color:#102f62;border-radius:50%;font-size:12px;font-weight:600}
 #lxDeskStyles .le-app .le-main{flex:1;background:var(--paper);border-top:1px solid var(--line);border-left:1px solid var(--line);border-top-left-radius:13px;display:flex;flex-direction:column;position:relative;padding:0 var(--space) 20px}
 #lxDeskStyles .le-app .le-heading{height:72px;gap:16px}
-#lxDeskStyles .le-app .le-homes{display:flex;flex-direction:column;gap:23px;flex:1}
 #lxDeskStyles .le-app .le-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #lxDeskStyles .le-app .le-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(116deg,light-dark(#f3f7ff,#252f46),light-dark(#dfebff,#2b3f62));border-radius:var(--r);padding:17px 0 15px 5%;height:177px;box-shadow:inset 0 0 0 1px light-dark(#5f8fe613,#ffffff0c)}
 #lxDeskStyles .le-app .le-hero.isexam{background:linear-gradient(116deg,light-dark(#fff8ef,#3d322c),light-dark(#ffead2,#4f382b));box-shadow:inset 0 0 0 1px light-dark(#f2a24819,#ffffff0c)}
@@ -321,8 +320,7 @@
 #lxDeskStyles .le-app .le-hero button>.li:last-child{margin-left:auto;width:14px;opacity:.55}
 #lxDeskStyles .le-app .le-art{position:absolute;pointer-events:none;right:1%;top:2%;width:52%;height:96%;display:flex;align-items:center;justify-content:center;z-index:-1}
 #lxDeskStyles .le-app .le-art svg{width:100%;height:100%;max-width:240px}
-#lxDeskStyles .le-app .le-listhead{justify-content:space-between;min-height:26px;margin-bottom:12px}
-#lxDeskStyles .le-app .le-listhead h2{font-size:17px;font-weight:600}
+#lxDeskStyles .le-app .le-listhead{justify-content:space-between}
 #lxDeskStyles .le-app .le-listhead button{font-size:13px;gap:2px;color:var(--sub);padding:4px 6px;margin-right:0}
 #lxDeskStyles .le-app .le-listhead button .li{width:14px;height:14px}
 #lxDeskStyles .le-app .le-fileicon{border-radius:3px;display:inline-grid;place-items:center;background:#f76839;color:white;font:700 11px/1 Arial;width:15px;height:16px;flex:none}
@@ -342,9 +340,6 @@
 #lxDeskStyles .le-app .le-pick .le-cover{display:flex;flex:none;width:33%;max-width:91px;border-radius:5px;box-shadow:0 1px 3px var(--shadow)}
 #lxDeskStyles .le-app .le-pick>span:last-child{display:flex;align-items:flex-start;flex-direction:column;gap:5px}
 #lxDeskStyles .le-app .le-pick strong{font-size:13px;font-weight:500;line-height:1.35}
-#lxDeskStyles .le-app .le-quick{display:grid;grid-template-columns:repeat(6,1fr);gap:11px}
-#lxDeskStyles .le-app .le-quick button{padding:12px 2px;gap:9px;background:var(--tint);border-radius:12px;flex-direction:column;font-size:13px;font-weight:500;height:92px}
-#lxDeskStyles .le-app .le-quick button:hover{box-shadow:inset 0 0 0 1px var(--accent17);transform:translateY(-2px)}
 #lxDeskStyles .le-app .le-stamp{display:grid;place-items:center;background:linear-gradient(150deg,color-mix(in srgb,var(--accent17) 63%,white),var(--accent17) 77%);width:33px;height:33px;color:white;border-radius:10px;box-shadow:inset 0 1px 2px #ffffff7a,0 3px 6px color-mix(in srgb,var(--accent17) 18%,transparent)}
 #lxDeskStyles .le-app .le-stamp .li{width:20px;height:20px;stroke-width:1.9}
 @container le (max-width:850px){
@@ -354,7 +349,6 @@
  #lxDeskStyles .le-app .le-splash{gap:12px;padding:12px}
  #lxDeskStyles .le-app .le-splash>button{width:48%}
  #lxDeskStyles .le-app .le-notes h3{font-size:16px}
- #lxDeskStyles .le-app .le-quick{gap:6px}
  #lxDeskStyles .le-app .le-hero button{width:49%;font-size:13px}
  #lxDeskStyles .le-app .le-pick .le-cover{width:28%}
  #lxDeskStyles .le-app .le-shelf{gap:10px}
@@ -365,7 +359,6 @@
  #lxDeskStyles .le-app .le-heading{height:64px}
  #lxDeskStyles .le-app .le-art{width:47%}
  #lxDeskStyles .le-app .le-hero button>.li:last-child{display:none}
- #lxDeskStyles .le-app .le-quick button{font-size:12px}
  #lxDeskStyles .le-app button.le-pick{gap:7px;padding:8px}
  #lxDeskStyles .le-app .le-pick .le-meta{font-size:12px}
  #lxDeskStyles .le-app .le-splash>button{width:44%}
@@ -373,14 +366,11 @@
 @container le (max-width:610px){
  #lxDeskStyles .le-app{--space:13px}
  #lxDeskStyles .le-app .le-heading{gap:0}
- #lxDeskStyles .le-app .le-homes{gap:16px}
  #lxDeskStyles .le-app .le-hero{padding:12px;height:auto}
  #lxDeskStyles .le-app .le-hero h2{font-size:15px;margin:0}
  #lxDeskStyles .le-app .le-hero button{width:100%;margin-left:0;height:34px;background:var(--glass);font-size:12px;gap:6px;margin-top:4px}
  #lxDeskStyles .le-app .le-hero button .li{width:15px}
  #lxDeskStyles .le-app .le-art{position:relative;width:100%;height:86px;top:0;right:auto}
- #lxDeskStyles .le-app .le-quick{grid-template-columns:repeat(6,minmax(54px,1fr));gap:7px}
- #lxDeskStyles .le-app .le-quick button{height:76px;gap:5px}
  #lxDeskStyles .le-app .le-shelf{display:flex;flex-direction:column}
  #lxDeskStyles .le-app .le-picker{grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:6px}
  #lxDeskStyles .le-app .le-pick .le-cover{display:none}
@@ -404,12 +394,6 @@
  #lxDeskStyles .le-app .le-tools button,#lxDeskStyles .le-app .le-headlinks button,#lxDeskStyles .le-app .le-hero button{min-height:42px}
  #lxDeskStyles .le-app .le-hero{height:auto}
 }
-#lxDeskStyles .le-app .le-resources{margin-top:24px}
-#lxDeskStyles .le-app .le-rhead{gap:14px;margin-bottom:12px;flex-wrap:wrap}
-#lxDeskStyles .le-app .le-rhead h2{font-size:17px;letter-spacing:0;font-weight:600}
-#lxDeskStyles .le-app .le-rtabs{display:flex;align-items:center;gap:4px}
-#lxDeskStyles .le-app .le-rtabs button{padding:5px 10px;color:var(--sub);font-weight:400;font-size:13px;border-radius:8px}
-#lxDeskStyles .le-app .le-rtabs button[aria-pressed=true]{color:var(--ink);background:var(--hover);font-weight:600}
 #lxDeskStyles{margin:auto}
 #lxDeskStyles .le-app{padding:0;--rt-radius:13px;box-shadow:none;--space:clamp(18px,3.8cqw,45px)}
 #lxDeskStyles .le-app .le-main{height:760px;padding-bottom:14px}
@@ -423,8 +407,6 @@
 #lxDeskStyles .le-app .ld-brand .li{height:15px;width:15px}
 #lxDeskStyles .le-app .ld-spark{flex:none;width:32px;height:32px;transform:rotate(-6deg)}
 #lxDeskStyles .le-app .le-zone{display:block;flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:var(--line) transparent;margin:0 calc(-1 * var(--space));padding:1px var(--space) 24px;scroll-padding-top:8px}
-#lxDeskStyles .le-app .le-homes{gap:18px}
-#lxDeskStyles .le-app .le-listhead{margin:0 0 9px}
 #lxDeskStyles .le-app .le-listhead button{gap:2px}
 #lxDeskStyles .le-app .le-hero{height:151px;padding-top:12px;padding-bottom:10px}
 #lxDeskStyles .le-app .le-hero h2{font-size:17px;margin-bottom:3px}
@@ -437,7 +419,6 @@
 #lxDeskStyles .le-app .rt-doc .rs-keys{margin-top:6px;font-size:12px}
 #lxDeskStyles .le-app .rt-action{min-height:32px;padding:5px}
 #lxDeskStyles .le-app .rt-doc .rt-actions{margin:0 10px 10px}
-#lxDeskStyles .le-app .le-quick button{height:78px}
 #lxDeskStyles .le-app .le-feature{background:linear-gradient(120deg,var(--tile),var(--paper));padding:16px 16px 15px;gap:12px;justify-content:space-between}
 #lxDeskStyles .le-app .le-splash{padding:0;gap:15px}
 #lxDeskStyles .le-app .le-splash>button{width:47%}
@@ -487,25 +468,11 @@
 #lxDeskStyles .le-app .ld-answer{display:flex;align-items:center;gap:7px;color:var(--sub);font-size:13px}
 #lxDeskStyles .le-app .ld-answer .ld-spark{width:24px;height:24px}
 #lxDeskStyles .le-app .ld-answer b{color:var(--ink);font-weight:500}
-#lxDeskStyles .le-app .le-resources{margin-top:23px}
-#lxDeskStyles .le-app .le-rhead{gap:14px;margin-bottom:9px}
-#lxDeskStyles .le-app .le-rtabs{flex:none}
-#lxDeskStyles .le-app .le-rtabs button:hover{background:var(--fill)}
 #lxDeskStyles .le-app .ld-search{display:flex;align-items:center;width:min(200px,29%);gap:6px;border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:6px 9px;margin-left:auto;color:var(--sub)}
 #lxDeskStyles .le-app .ld-search input{width:100%;font-size:13px;font-family:inherit;color:var(--ink);background:transparent;padding:0;border:0}
 #lxDeskStyles .le-app .ld-search .li{width:15px;height:15px}
 #lxDeskStyles .le-app .ld-search:focus-within{border-color:var(--sky)}
-#lxDeskStyles .le-app .ld-subjects{gap:8px;flex-wrap:wrap;font-size:13px;padding:3px 0 7px}
-#lxDeskStyles .le-app .ld-subjects>button{padding:4px 9px;font-weight:400;color:var(--sub)}
-#lxDeskStyles .le-app .ld-subjects button[aria-pressed=true]{color:var(--blue);background:var(--pale);font-weight:600}
-#lxDeskStyles .le-app .ld-subjects .ld-filter{display:inline-flex;gap:5px;margin-left:auto;color:var(--sub);font-weight:400}
 #lxDeskStyles .le-app .ld-filter .li{width:14px;height:14px}
-#lxDeskStyles .le-app .ld-filters{padding-bottom:7px}
-#lxDeskStyles .le-app .ld-filterline{display:flex;gap:4px 10px;margin-bottom:4px;align-items:center;flex-wrap:wrap;font-size:13px}
-#lxDeskStyles .le-app .ld-filterline span{color:var(--sub);margin-right:6px}
-#lxDeskStyles .le-app .ld-filterline button{padding:3px 8px;color:var(--sub)}
-#lxDeskStyles .le-app .ld-filterline button[aria-pressed=true]{background:var(--fill);color:var(--ink);font-weight:600}
-#lxDeskStyles .le-app .ld-filterline button:hover,#lxDeskStyles .le-app .ld-subjects button:hover{background:var(--fill)}
 #lxDeskStyles .le-app .ld-wall{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;
   --resource-gap:22px;gap:0 16px;padding:7px 0;
@@ -571,7 +538,6 @@
  #lxDeskStyles .le-app .le-feature .ld-open{padding:5px 7px}
  #lxDeskStyles .le-app .le-pick .le-cover{max-width:70px}
  #lxDeskStyles .le-app .le-pick strong{font-size:13px}
- #lxDeskStyles .le-app .le-rhead{gap:10px}
  #lxDeskStyles .le-app .ld-wall{column-gap:12px;--resource-gap:18px}
 }
 @container le (max-width:720px){
@@ -590,8 +556,6 @@
  #lxDeskStyles .le-app .le-hero{height:auto;padding:10px}
  #lxDeskStyles .le-app .le-hero button{width:100%;font-size:12px}
  #lxDeskStyles .le-app .le-pair{gap:8px}
- #lxDeskStyles .le-app .le-quick{grid-template-columns:repeat(6,minmax(54px,1fr))}
- #lxDeskStyles .le-app .le-quick button{height:66px;font-size:12px;padding:6px 2px;gap:5px}
  #lxDeskStyles .le-app .le-stamp{width:27px;height:27px;border-radius:8px}
  #lxDeskStyles .le-app .le-splash{flex-direction:row}
  #lxDeskStyles .le-app .le-splash>button{width:42%}
@@ -610,11 +574,7 @@
  #lxDeskStyles .le-app .ld-files{width:32%;height:126px}
  #lxDeskStyles .le-app .ld-files .le-cover{width:92%;left:0}
  #lxDeskStyles .le-app .ld-files .le-cover:last-child{left:8%;top:32%}
- #lxDeskStyles .le-app .le-rhead{gap:7px}
  #lxDeskStyles .le-app .ld-search{width:100%;flex-basis:100%}
- #lxDeskStyles .le-app .ld-subjects{gap:2px}
- #lxDeskStyles .le-app .ld-filterline{gap:4px}
- #lxDeskStyles .le-app .ld-filterline button{padding:3px 5px}
  #lxDeskStyles .le-app .ld-wall{column-gap:10px;--resource-gap:16px}
  #lxDeskStyles .le-app .ld-cardname{font-size:12px;line-height:17px}
  #lxDeskStyles .le-app .ld-foot{font-size:12px}
@@ -650,15 +610,11 @@
 #lxDeskStyles .le-app .lx-cat{position:relative;display:inline-block;width:44px;height:44px;flex:none;overflow:hidden;border-radius:50%;box-shadow:0 3px 18px var(--shadow)}
 #lxDeskStyles .le-app .lx-cat img{position:absolute;height:144%;width:auto;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%)}
 #lxDeskStyles .ld-answer .lx-cat{width:24px;height:24px}
-#lxDeskStyles .le-app .le-homes{gap:20px}
 #lxDeskStyles .le-app .le-zone{overscroll-behavior:contain;overflow-anchor:none}
-#lxDeskStyles .le-app .le-listhead h2,#lxDeskStyles .le-app .le-rhead h2{font-size:16.5px}
 #lxDeskStyles .le-app .le-shelf{min-height:217px}
 #lxDeskStyles .le-app .le-pick .le-cover svg,#lxDeskStyles .le-app .le-cover svg{display:block;width:100%;height:auto}
 #lxDeskStyles .le-app .le-feature{background:linear-gradient(113deg,light-dark(#f3f7ff,#253047),var(--paper));gap:15px}
-#lxDeskStyles .le-app .le-quick button{height:69px}
 #lxDeskStyles .le-app .le-quick button .le-stamp{width:28px;height:28px}
-#lxDeskStyles .le-app .ld-subjects{gap:3px}
 #lxDeskStyles .le-app .ld-start{min-height:249px}
 #lxDeskStyles .le-app .ld-start p{max-width:385px;font-size:14px;line-height:1.75;margin:10px 0 20px}
 #lxDeskStyles .le-app .ld-start .rt-btn{padding:9px 15px}
@@ -686,25 +642,11 @@
 #lxDeskStyles .book .le-heading{height:82px}
 #lxDeskStyles .book .le-heading h1{color:var(--ink)}
 #lxDeskStyles .le-app .lx-id{display:flex;align-items:center}
-#lxDeskStyles .book .le-listhead,#lxDeskStyles .book .le-rhead{margin-bottom:10px}
-#lxDeskStyles .book .le-listhead h2,#lxDeskStyles .book .le-rhead h2{font-size:16px;font-weight:600}
 #lxDeskStyles .book .le-listhead button{color:var(--sub)}
-#lxDeskStyles .book .le-homes{gap:21px}
-#lxDeskStyles .book .le-quick{gap:0;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:hidden}
-#lxDeskStyles .book .le-quick button{height:62px;flex-direction:row;gap:8px;background:transparent;border-radius:0;padding:8px 3px;font-size:14px;font-weight:500}
 #lxDeskStyles .book .le-quick button:hover{box-shadow:none;background:var(--fill);transform:none}
-#lxDeskStyles .book .le-quick button:focus-visible{outline-offset:-3px}
-#lxDeskStyles .book .le-quick button+button{border-left:1px solid var(--hair)}
 #lxDeskStyles .book .le-quick .le-stamp{height:28px;width:28px;box-shadow:none;color:var(--accent17);background:none}
 #lxDeskStyles .book .le-stamp .li{stroke-width:1.6;width:22px;height:22px}
 #lxDeskStyles .book .ld-pic,#lxDeskStyles .book .ld-search{border-radius:8px}
-#lxDeskStyles .book .ld-subjects button[aria-pressed=true]{color:var(--accent-ink);background:var(--soft-ink)}
-#lxDeskStyles .book .ld-subjects>button:first-child{margin-left:-5px}
-#lxDeskStyles .book .le-resources{margin-top:21px}
-#lxDeskStyles .book .le-rhead .le-rtabs{gap:12px;margin-left:10px}
-#lxDeskStyles .book .le-rhead .le-rtabs button{background:none;border-radius:0;padding:4px 2px;position:relative}
-#lxDeskStyles .book .le-rhead .le-rtabs button[aria-pressed=true]{color:var(--accent-ink)}
-#lxDeskStyles .book .le-rhead .le-rtabs button[aria-pressed=true]:after{position:absolute;content:"";height:2px;left:2px;right:2px;bottom:-2px;background:currentColor}
 #lxDeskStyles .book .ld-start{isolation:isolate;position:relative;min-height:266px;border:1px solid light-dark(#d9e2dc,#2f4b42);padding:26px 4%;background:linear-gradient(110deg,light-dark(#f0f4ec,#253532),light-dark(#d6e8e1,#263c39))}
 #lxDeskStyles .book .ld-start h2{font:650 25px/1.45 var(--serif);color:light-dark(#163e3a,#e0f1e6)}
 #lxDeskStyles .book .ld-start p{max-width:336px;color:light-dark(#4f655d,#c0d7d2)}
@@ -749,16 +691,10 @@
 #lxDeskStyles .le-app .rt-panel .lx-kind{margin-top:4px}
 #lxDeskStyles .le-app .lx-receipt{font-size:12px;color:var(--accent-ink,var(--blue));font-weight:500;margin-inline:10px}
 @container le (max-width:850px){
- #lxDeskStyles .book .le-quick button{font-size:12px;gap:4px}
  #lxDeskStyles .le-app .rs-tray{width:100%}
  #lxDeskStyles .le-app .le-heading{height:67px}
- #lxDeskStyles .le-app .ld-subjects{gap:1px}
- #lxDeskStyles .le-app .ld-subjects button{padding-inline:8px}
 }
 @container le (max-width:680px){
- #lxDeskStyles .book .le-quick{grid-template-columns:repeat(6,minmax(54px,1fr))}
- #lxDeskStyles .book .le-quick button{height:44px;font-size:13px}
- #lxDeskStyles .book .le-quick button:nth-child(n+4){border-top:1px solid var(--hair)}
  #lxDeskStyles .le-app .ld-start{min-height:210px;padding:20px}
  #lxDeskStyles .le-app .ld-start h2{font-size:20px}
  #lxDeskStyles .le-app .ld-start p{font-size:13px}
@@ -767,7 +703,6 @@
  #lxDeskStyles .le-app .rt-composer .rt-example{order:3}
  #lxDeskStyles .le-app .ld-single{gap:10px;padding:13px;min-height:120px}
  #lxDeskStyles .le-app .ld-single .le-cover{width:118px}
- #lxDeskStyles .book .le-homes{gap:14px}
 }
 @container le (max-width:590px){
  #lxDeskStyles .le-app .le-heading{height:auto;min-height:65px;gap:6px;padding:10px 0}
@@ -783,11 +718,9 @@
  #lxDeskStyles .le-app .le-splash{flex-direction:row;align-items:center}
  #lxDeskStyles .le-app .le-splash>button{width:38%}
  #lxDeskStyles .le-app .le-splash .le-cover{height:auto}
- #lxDeskStyles .le-app .ld-subjects{gap:0}
  #lxDeskStyles .le-app .le-picker{display:flex;flex-wrap:wrap}
  #lxDeskStyles .le-app .le-picker .le-pick{flex:1 1 90px;min-height:40px}
  #lxDeskStyles .le-app .le-pick strong{font-size:12px}
- #lxDeskStyles .book .le-rhead .le-rtabs{margin:0;gap:8px}
  #lxDeskStyles .le-app .ld-single{flex-direction:column;align-items:flex-start}
  #lxDeskStyles .le-app .ld-single>div{min-width:0}
  #lxDeskStyles .le-app .ld-single .le-cover{width:135px}
@@ -802,22 +735,15 @@
  #lxDeskStyles .le-app .le-context button{font-size:12px;gap:2px}
  #lxDeskStyles .le-app .le-context{gap:0 6px}
  #lxDeskStyles .le-app .le-splash>button{display:none}
- #lxDeskStyles .le-app .le-quick button{font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){#lxDeskStyles .le-app *{animation:none!important;transition:none!important}}
 @container le (min-width:681px){
  #lxDeskStyles .le-app .le-main{height:831px}
  #lxDeskStyles .le-app .le-heading{height:71px}
- #lxDeskStyles .le-app .le-homes{gap:16px}
- #lxDeskStyles .le-app .le-listhead{margin-bottom:8px}
- #lxDeskStyles .le-app .le-resources{margin-top:17px}
- #lxDeskStyles .le-app .le-rhead{margin-bottom:6px}
  #lxDeskStyles .le-app .ld-start{min-height:225px;padding-block:18px}
  #lxDeskStyles .le-app .ld-single{min-height:191px}
  #lxDeskStyles .le-app .ld-single .le-cover{width:clamp(148px,22cqw,221px)}
  #lxDeskStyles .book .ld-single{background:var(--surface)}
- #lxDeskStyles .book .le-quick button{height:57px}
- #lxDeskStyles .bright .le-quick button{gap:6px;padding-block:8px}
  #lxDeskStyles .bright .le-quick .le-stamp{flex:none;border-radius:8px}
 }
 
@@ -835,11 +761,6 @@
 }
 #lxDeskStyles .le-app .rt-panel{max-height:calc(100dvh - 40px)}
 #lxDeskStyles .le-app .le-heading{height:clamp(74px,10vh,98px)}
-#lxDeskStyles .le-app .le-listhead h2,#lxDeskStyles .le-app .le-rhead h2{font-size:17px}
-#lxDeskStyles .le-app .le-listhead{margin-bottom:11px}
-#lxDeskStyles .le-app .le-listhead button,#lxDeskStyles .le-app .le-rtabs button{font-size:14px}
-#lxDeskStyles .le-app .le-homes{gap:clamp(18px,2.8vh,29px)}
-#lxDeskStyles .le-app .le-resources{margin-top:clamp(18px,2.5vh,26px)}
 #lxDeskStyles .le-app .rs-tray{
   position:absolute;z-index:2;inset-inline:0;bottom:var(--dock-inset);
   width:min(800px,calc(100% - 2 * var(--space)));margin:0 auto;
@@ -863,20 +784,14 @@
 #lxDeskStyles .le-app .ld-single .rt-meta,#lxDeskStyles .le-app .le-notes p{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;line-height:1.55}
 #lxDeskStyles .le-app .ld-single{min-height:0;padding:16px}
 #lxDeskStyles .le-app .ld-single .le-cover{width:clamp(100px,16cqw,182px)}
-#lxDeskStyles .le-app .le-quick{border:0;box-shadow:none;background:none;overflow:visible;gap:6px}
-#lxDeskStyles .le-app .le-quick button{isolation:isolate;border:none!important;background:none;box-shadow:none;transform:none;gap:10px;border-radius:10px;height:54px;font-size:15px;font-weight:500;transition:background .18s,color .18s}
 #lxDeskStyles .le-app .le-quick button .le-stamp{box-shadow:none;border-radius:0;background:none;position:relative;flex:none;transition:transform .2s}
-#lxDeskStyles .book .le-quick button{justify-content:flex-start;padding-left:clamp(4px,1.3cqw,18px)}
 #lxDeskStyles .book .le-quick button:hover{background:#f3f3ee;color:var(--accent-ink)}
 #lxDeskStyles .book .le-quick .le-stamp .li{width:25px;height:25px;stroke-width:1.55}
 #lxDeskStyles .book .le-quick .le-stamp::before{content:"";position:absolute;width:20px;height:18px;left:-2px;bottom:2px;background:currentColor;opacity:.1;border-radius:43% 52% 39% 51%;transform:rotate(-16deg);z-index:-1}
 #lxDeskStyles .book .le-quick button:hover .le-stamp{transform:translateY(-2px)}
 #lxDeskStyles .bright{--press:#4369ce;--blue:#3457b9;--link:#3457b9;--ink:#202937;--sub:#666e7e;--tile:#f5f8fd;--lightblue:#edf3ff;--shell:#f6f7fa;--r:13px}
 #lxDeskStyles .bright .lx-cat{box-shadow:none;border-radius:0}
-#lxDeskStyles .bright .le-quick{padding:3px 0 4px;background:#f7f9fc;border-radius:14px}
-#lxDeskStyles .bright .le-quick button{height:85px;gap:5px;font-size:14.5px}
 #lxDeskStyles .bright .le-quick button:hover{background:#eef2fa}
-#lxDeskStyles .bright .le-quick button .le-stamp{width:39px;height:39px}
 #lxDeskStyles .bright .le-quick button .le-stamp svg{width:100%;height:100%}
 #lxDeskStyles .bright .le-quick button:hover .le-stamp{transform:translateY(-2px) rotate(-5deg)}
 #lxDeskStyles .le-app .le-shelf{gap:16px;grid-template-columns:minmax(0,1.99fr) minmax(0,1fr);min-height:0}
@@ -916,7 +831,6 @@
 }
 @container le (max-width:1000px){
  #lxDeskStyles .le-app{--space:3.2cqw}
- #lxDeskStyles .le-app .le-quick button{font-size:14px;padding-inline:4px;gap:5px;justify-content:center}
  #lxDeskStyles .le-app .le-feature{padding:13px}
  #lxDeskStyles .le-app .le-splash{gap:14px}
  #lxDeskStyles .le-app .le-splash>button{width:42%}
@@ -927,7 +841,6 @@
  #lxDeskStyles .le-app .le-pick strong{font-size:14px}
 }
 @container le (max-width:850px){
- #lxDeskStyles .le-app .le-quick button{font-size:13px}
  #lxDeskStyles .le-app .le-notes p{font-size:12px}
  #lxDeskStyles .le-app .le-splash>button{width:39%}
  #lxDeskStyles .le-app button.le-pick{gap:9px;padding:8px}
@@ -938,18 +851,9 @@
  #lxDeskStyles .le-app .le-window>button[data-do=nav],#lxDeskStyles .le-window .le-dot,#lxDeskStyles .le-window .le-route,#lxDeskStyles .le-window .lx-brand,#lxDeskStyles .le-app .lx-demo>span{display:none}
  #lxDeskStyles .le-app .le-window{padding-inline:14px 8px}
  #lxDeskStyles .le-app .le-heading{min-height:58px;height:auto;padding:12px 0;gap:6px}
- #lxDeskStyles .le-app .le-homes{gap:17px}
- #lxDeskStyles .le-app .le-resources{margin-top:18px}
- #lxDeskStyles .le-app .le-quick{gap:2px}
- #lxDeskStyles .le-app .le-quick button{height:46px}
- #lxDeskStyles .bright .le-quick button{height:70px;gap:3px}
- #lxDeskStyles .bright .le-quick button .le-stamp{width:32px;height:32px}
- #lxDeskStyles .le-app .le-listhead h2,#lxDeskStyles .le-app .le-rhead h2{font-size:16px}
- #lxDeskStyles .le-app .le-listhead{margin-bottom:7px}
  #lxDeskStyles .le-app .le-main{--dock-inset:max(12px,env(safe-area-inset-bottom))}
  #lxDeskStyles .le-app .lx-switch button{font-size:12px;padding-inline:9px}
  #lxDeskStyles .le-app .lx-demo{gap:5px}
- #lxDeskStyles .le-app .le-rtabs button{padding:5px 7px;font-size:13px}
  #lxDeskStyles .le-app .le-pick .le-cover{display:none}
  #lxDeskStyles .le-app .le-feature .rt-actions{gap:2px}
 }
@@ -982,10 +886,7 @@
 }
 @media (max-height:735px){
  #lxDeskStyles .le-app .le-heading{height:60px}
- #lxDeskStyles .le-app .le-homes{gap:14px}
- #lxDeskStyles .le-app .le-resources{margin-top:15px}
  #lxDeskStyles .le-app .le-main{--dock-inset:max(12px,env(safe-area-inset-bottom))}
- #lxDeskStyles .le-app .le-listhead{margin-bottom:6px}
 }
 #lxDeskStyles .le-app .le-window .lx-restart{display:inline-flex;width:26px}
 #lxDeskStyles .le-app button.le-pick[aria-pressed=true]{box-shadow:inset 0 0 0 .5px var(--pick-edge)}
@@ -1016,52 +917,15 @@
 }
 @media (max-height:880px) and (min-width:1001px){
  #lxDeskStyles .le-app .le-heading{height:74px}
- #lxDeskStyles .le-app .le-homes{gap:18px}
- #lxDeskStyles .le-app .le-resources{margin-top:16px}
- #lxDeskStyles .bright .le-quick button{height:76px}
  #lxDeskStyles .le-app .le-feature{padding:18px 20px}
  #lxDeskStyles .le-app .le-splash>button{max-width:min(354px,45vh)}
- #lxDeskStyles .le-app .le-listhead{margin-bottom:8px}
 }
-/* Keep task shortcuts in one row at every viewport width. */
-#lxDeskStyles .le-app .le-quick{
- grid-template-columns:repeat(6,minmax(54px,1fr));grid-template-rows:auto;
- grid-auto-flow:column;overflow-x:auto;overscroll-behavior-inline:contain;
- scrollbar-width:thin;scroll-snap-type:x proximity;scrollbar-color:#ced1d7 transparent;
-}
-#lxDeskStyles .le-app .le-quick button{flex-direction:row;align-items:center;white-space:nowrap;scroll-snap-align:start;outline-offset:-3px}
-#lxDeskStyles .bright .le-quick{padding-block:3px;gap:0}
-#lxDeskStyles .bright .le-quick button{height:56px;gap:9px;font-size:15px;font-weight:500}
-#lxDeskStyles .bright .le-quick button .le-stamp{width:33px;height:33px}
-@container le (max-width:1000px){
- #lxDeskStyles .le-app .le-quick{gap:0}
- #lxDeskStyles .le-app .le-quick button{height:48px;gap:5px;font-size:14px;padding-inline:0}
- #lxDeskStyles .bright .le-quick button .le-stamp{width:29px;height:29px}
- #lxDeskStyles .book .le-quick button .le-stamp{width:23px;height:23px}
- #lxDeskStyles .book .le-quick .le-stamp .li{width:22px;height:22px}
-}
-@container le (max-width:750px){
- #lxDeskStyles .le-app .le-quick button{font-size:13px;gap:4px;height:43px}
- #lxDeskStyles .bright .le-quick button .le-stamp{width:26px;height:26px}
- #lxDeskStyles .book .le-quick button .le-stamp,#lxDeskStyles .book .le-quick .le-stamp .li{width:20px;height:20px}
- #lxDeskStyles .le-app .le-homes>div:last-child .le-listhead{margin-bottom:4px}
-}
-@container le (max-width:590px){
- #lxDeskStyles .le-app .le-quick button{height:56px;font-size:12px;flex-direction:column;justify-content:center;gap:4px;padding:0;font-weight:500}
- #lxDeskStyles .book .le-quick .le-stamp::before{height:13px;width:16px}
- #lxDeskStyles .bright .le-quick button .le-stamp{height:25px;width:25px}
-}
-@container le (max-width:345px){
- #lxDeskStyles .le-app .le-quick{grid-template-columns:repeat(6,minmax(49px,1fr))}
- #lxDeskStyles .le-app .le-quick button{letter-spacing:-.25px}
-}
-
 /* Type hierarchy shared by both themes */
 #lxDeskStyles .le-app {
   --ui-font: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;
   --type-heading: 26px;
   --type-feature: 20px;
-  --type-section: 16px;
+  --type-section: 18px;
   --type-control: 14px;
   --type-caption: 13px;
   --type-meta: 12px;
@@ -1164,7 +1028,6 @@
   #lxDeskStyles .le-app .le-heading{min-height:68px}
 }
 #lxDeskStyles .le-app .le-feature .rt-actions button,#lxDeskStyles .le-app .rt-panel .rt-btn{font-weight:500}
-#lxDeskStyles .le-app .le-quick button{line-height:1.4}
 #lxDeskStyles .le-app .ld-start h2{font-size:22px;font-weight:600;line-height:1.4}
 #lxDeskStyles .le-app.book .ld-start h2{font-size:24px;font-weight:650}
 #lxDeskStyles .le-app .le-feature .le-notes h3,#lxDeskStyles .le-app .le-pick strong{
@@ -1172,8 +1035,6 @@
 }
 #lxDeskStyles .le-app .le-notes{overflow:hidden}
 #lxDeskStyles .le-app .le-quick button:focus-visible{outline:2px solid var(--press);outline-offset:-3px}
-#lxDeskStyles .le-app .le-rhead{align-items:center}
-#lxDeskStyles .le-app .ld-filterline button{padding:4px 8px}
 #lxDeskStyles .le-app .le-pick .le-cover{flex-shrink:0}
 @container le (max-width:850px){
   #lxDeskStyles .le-app {--type-heading:21px;--type-feature:18px}
@@ -1187,10 +1048,8 @@
 }
 @container le (max-width:680px){
   #lxDeskStyles .le-app{--type-heading:19px}
-  #lxDeskStyles .le-app .ld-subjects>button{padding:5px 7px}
   #lxDeskStyles .le-app .le-feature .rt-actions .rt-action{font-size:13px}
   #lxDeskStyles .le-app .ld-cardname{font-size:13px}
-  #lxDeskStyles .le-app .ld-subjects,#lxDeskStyles .le-app .ld-filterline{font-size:13px}
   #lxDeskStyles .le-app .ld-start h2,#lxDeskStyles .le-app.book .ld-start h2{font-size:19px}
   #lxDeskStyles .le-app .ld-start p{font-size:13px}
 }
@@ -1198,31 +1057,20 @@
   #lxDeskStyles .le-app{--type-feature:16px;--type-caption:12px}
   #lxDeskStyles .le-app .le-picker button.le-pick strong{font-size:12px}
   #lxDeskStyles .le-app .le-picker button.le-pick{min-height:44px}
-  #lxDeskStyles .le-app .le-rhead .le-rtabs button{font-size:13px}
-  #lxDeskStyles .le-app .ld-subjects{justify-content:space-between}
-  #lxDeskStyles .le-app .ld-subjects>button{padding:5px clamp(3px,1cqw,6px)}
-  #lxDeskStyles .le-app .ld-subjects .ld-filter{margin-left:0}
   #lxDeskStyles .le-app .le-window .lx-switch button{padding-inline:9px}
   #lxDeskStyles .le-app .rt-panel .rt-bottom{gap:6px}
 }
 @container le (max-width:590px){
   #lxDeskStyles .le-app{--type-heading:18px}
   #lxDeskStyles .le-app.book .le-heading h1{letter-spacing:0}
-  #lxDeskStyles .le-app .ld-subjects>button{font-size:12px}
   #lxDeskStyles .le-app .ld-start h2,#lxDeskStyles .le-app.book .ld-start h2{font-size:18px}
 }
 @container le (max-width:410px){
   #lxDeskStyles .le-app{--type-heading:16px}
-  #lxDeskStyles .le-app .ld-subjects .ld-filter{gap:3px}
-  #lxDeskStyles .le-app .ld-filterline{gap:4px}
-  #lxDeskStyles .le-app .ld-subjects>button{padding:5px 3px}
-  #lxDeskStyles .le-app .ld-filterline button{padding:4px 5px}
   #lxDeskStyles .le-app .le-feature .le-splash{gap:10px}
   #lxDeskStyles .le-app .le-feature .le-splash>button{width:34%}
 }
 @container le (max-width:360px){
-  #lxDeskStyles .le-app .ld-subjects>button{padding:5px 2px}
-  #lxDeskStyles .le-app .ld-subjects .ld-filter .li:last-child{display:none}
   #lxDeskStyles .le-app .le-heading h1{font-size:15px}
   #lxDeskStyles .le-app.book .le-heading h1{font-size:16px}
 }
@@ -1251,32 +1099,145 @@
   #lxDeskStyles .le-app .le-picker button.le-pick{background:var(--surface);border-radius:8px}
   #lxDeskStyles .le-app .le-picker button.le-pick[aria-pressed=true]{background:var(--pick-paper)}
 }
-/* Leave room for the subject filters above the idle composer on laptops. */
+/* Keep the floating composer and task preview usable on laptops. */
 @media (min-width:721px) and (max-height:820px){
   #lxDeskStyles .le-app .le-main{--dock-inset:max(14px,env(safe-area-inset-bottom))}
   #lxDeskStyles .le-app .rs-tray .lx-inner{padding:10px 13px 8px}
   #lxDeskStyles .le-app .rs-tray .lx-inner textarea{margin-bottom:6px}
   #lxDeskStyles .le-app .rs-tray .le-context{min-height:32px}
   #lxDeskStyles .le-app .le-heading{height:60px}
-  #lxDeskStyles .le-app .le-homes{gap:12px}
-  #lxDeskStyles .le-app .le-listhead{margin-bottom:6px}
-  #lxDeskStyles .le-app .le-resources{margin-top:12px}
-  #lxDeskStyles .le-app .le-shelf{min-height:clamp(212px,min(31.8cqw,100dvh - 470px),312px)}
+  #lxDeskStyles .le-app .le-shelf{min-height:clamp(212px,min(31.8cqw,100dvh - 483px),302px)}
   #lxDeskStyles .le-app .le-feature{padding:15px 18px;gap:12px}
-  #lxDeskStyles .le-app .le-splash>button{max-width:clamp(230px,calc(100dvh - 418px),350px)}
-  #lxDeskStyles .le-app .le-quick button{height:44px}
-  #lxDeskStyles .le-app .le-rhead{margin-bottom:4px}
+  #lxDeskStyles .le-app .le-pick .le-cover{max-width:clamp(76px,calc(55dvh - 303px),112px)}
+  #lxDeskStyles .le-app .le-splash>button{max-width:clamp(226px,calc((100dvh - 563px) * 1.77),350px)}
 }
 @media (min-width:1001px) and (max-height:785px){
   #lxDeskStyles .le-app{--space:max(4.8cqw,calc((100cqw - max(994px,147dvh)) / 2))}
 }
 @media (min-width:721px) and (min-height:820.01px) and (max-height:910px){
   #lxDeskStyles .le-app .le-heading{height:clamp(66px,20dvh - 99px,81px)}
-  #lxDeskStyles .le-app .le-listhead{margin-bottom:6px}
-  #lxDeskStyles .le-app .le-homes{gap:clamp(14px,10dvh - 69px,21px)}
-  #lxDeskStyles .le-app .le-resources{margin-top:14px}
-  #lxDeskStyles .le-app .le-quick button{height:48px}
   #lxDeskStyles .le-app .le-shelf{min-height:clamp(232px,min(31.8cqw,37.8dvh),342px)}
+}
+
+/* Section layout, shared by the two teaching themes. */
+#lxDeskStyles .le-app{
+  --section-space:clamp(24px,10dvh - 58px,32px);
+  --title-space:clamp(12px,2.5dvh - 8.5px,14px);
+  --shortcut-height:clamp(56px,10dvh - 26px,64px);
+  --heading-gap:28px;
+  --subject-gap:12px;
+  --tab-gap:24px;
+  --control-row:32px;
+}
+#lxDeskStyles .le-app .le-homes{display:flex;flex-direction:column;gap:var(--section-space)}
+#lxDeskStyles .le-app .le-listhead{margin:0 0 var(--title-space);min-height:26px}
+#lxDeskStyles .le-app .le-listhead button{font-weight:400}
+#lxDeskStyles .le-app .le-quick{
+  display:grid;grid-template-columns:repeat(6,minmax(60px,1fr));grid-auto-flow:column;
+  overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;
+  scroll-snap-type:x proximity;scrollbar-color:var(--line) transparent;
+}
+#lxDeskStyles .le-app .le-quick button{
+  display:flex;flex-direction:row;align-items:center;justify-content:center;gap:10px;
+  padding:0 4px;height:var(--shortcut-height);font-size:14px;font-weight:500;line-height:22px;
+  border:0;background:none;white-space:nowrap;scroll-snap-align:start;
+  transition:background .18s,color .18s;border-radius:10px;isolation:isolate;
+}
+#lxDeskStyles .book .le-quick button{justify-content:flex-start;padding-left:clamp(8px,1.1cqw,16px)}
+#lxDeskStyles .bright .le-quick{background:#f6f8fc;border-radius:13px}
+#lxDeskStyles .bright .le-quick button .le-stamp{width:32px;height:32px}
+#lxDeskStyles .le-app .le-resources{margin-top:var(--section-space)}
+#lxDeskStyles .le-app .le-rhead{
+  column-gap:var(--heading-gap);row-gap:14px;align-items:center;
+  flex-wrap:wrap;margin-bottom:var(--title-space);
+}
+#lxDeskStyles .le-app .le-rtabs{display:flex;flex:none;align-items:center;gap:var(--tab-gap)}
+#lxDeskStyles .le-app .le-rtabs button{
+  color:var(--sub);font-weight:400;font-size:14px;line-height:22px;
+  background:none;padding:6px 0;border-radius:0;position:relative;
+}
+#lxDeskStyles .le-app .le-rtabs button:hover{color:var(--press)}
+#lxDeskStyles .le-app .le-rtabs button[aria-pressed=true]{color:var(--press);font-weight:500}
+#lxDeskStyles .le-app .le-rtabs button[aria-pressed=true]::after{
+  content:"";position:absolute;height:2px;left:0;right:0;bottom:0;border-radius:2px;background:currentColor;
+}
+#lxDeskStyles .le-app .ld-tools{display:flex;align-items:center;gap:16px;margin-left:auto}
+#lxDeskStyles .le-app .ld-tools .ld-search{width:200px;flex:1 1 auto;min-width:0}
+#lxDeskStyles .le-app .ld-filter{
+  display:inline-flex;align-items:center;justify-content:center;min-height:34px;gap:6px;padding:4px 7px;
+  color:var(--sub);font-size:14px;line-height:1.5;font-weight:400;white-space:nowrap;border-radius:7px;
+}
+#lxDeskStyles .le-app .ld-filter:hover{background:var(--fill)}
+#lxDeskStyles .le-app .ld-filter[aria-expanded=true]{color:var(--press);background:var(--pick-paper)}
+#lxDeskStyles .le-app .ld-filter[aria-expanded=true] .li:last-child{transform:rotate(180deg)}
+#lxDeskStyles .le-app .ld-facet:not(:empty){margin-bottom:18px}
+#lxDeskStyles .le-app .ld-filterline{display:flex;align-items:flex-start;gap:var(--subject-gap);margin-bottom:8px}
+#lxDeskStyles .le-app .ld-filterline:last-child{margin-bottom:0}
+#lxDeskStyles .le-app .ld-filterline span{color:var(--sub);line-height:var(--control-row);white-space:nowrap}
+#lxDeskStyles .le-app .ld-filterline>div{display:flex;flex-wrap:wrap;gap:6px var(--subject-gap)}
+#lxDeskStyles .le-app .ld-filterline button{
+  padding:4px 10px;min-height:var(--control-row);line-height:1.5;font-weight:400;
+  border-radius:7px;white-space:nowrap;color:var(--sub);
+}
+#lxDeskStyles .le-app .ld-filterline button:hover{background:var(--fill)}
+#lxDeskStyles .le-app .ld-filterline button[aria-pressed=true]{
+  color:var(--press);background:var(--pick-paper);font-weight:500;
+}
+#lxDeskStyles .le-app .ld-facet:not(.expanded) .ld-subjects span{display:none}
+/* Keep the filter control in reach when the floating composer would cover the subject row. */
+@media (max-height:952px){
+  #lxDeskStyles .le-app .ld-facet:not(.expanded){display:none}
+}
+#lxDeskStyles .le-app .ld-wall{padding-top:0}
+#lxDeskStyles .le-app .ld-cardname{line-height:22px;margin:10px 0 4px}
+@container le (max-width:1000px){
+  #lxDeskStyles .le-app{--heading-gap:24px;--subject-gap:8px}
+  #lxDeskStyles .le-app .le-quick button{gap:7px;padding-inline:2px;justify-content:center}
+  #lxDeskStyles .bright .le-quick button .le-stamp{width:28px;height:28px}
+  #lxDeskStyles .book .le-quick .le-stamp .li{width:22px;height:22px}
+}
+@container le (max-width:850px){
+  #lxDeskStyles .le-app{--type-section:17px;--tab-gap:20px}
+  #lxDeskStyles .le-app .le-quick button{font-size:13px;gap:5px}
+  #lxDeskStyles .le-app .ld-filterline button{padding-inline:8px}
+  #lxDeskStyles .le-app .le-quick button .le-stamp{width:24px;height:24px}
+}
+@container le (max-width:720px){
+  #lxDeskStyles .le-app{
+    --section-space:24px;--title-space:12px;--heading-gap:20px;
+    --subject-gap:6px;--type-section:16px;--shortcut-height:54px;
+  }
+  #lxDeskStyles .le-app .ld-filterline button{padding-inline:6px}
+  #lxDeskStyles .le-app .ld-filterline{font-size:13px}
+}
+@container le (max-width:620px){
+  #lxDeskStyles .le-app{--subject-gap:4px;--control-row:32px;--heading-gap:18px;--tab-gap:18px}
+  #lxDeskStyles .le-app .le-quick{grid-template-columns:repeat(6,minmax(0,1fr))}
+  #lxDeskStyles .le-app .le-quick button{height:68px;font-size:12px;line-height:18px;flex-direction:column;padding:0;gap:6px}
+  #lxDeskStyles .book .le-quick .le-stamp::before{height:13px;width:16px}
+  #lxDeskStyles .bright .le-quick button .le-stamp{height:25px;width:25px}
+  #lxDeskStyles .le-app .le-rhead{row-gap:12px}
+  #lxDeskStyles .le-app .ld-tools{width:100%;gap:12px}
+  #lxDeskStyles .le-app .ld-facet:not(.expanded){display:none}
+  #lxDeskStyles .le-app .ld-filterline{gap:8px}
+  #lxDeskStyles .le-app .ld-filterline button{padding:4px 7px}
+  #lxDeskStyles .le-app .ld-facet:not(:empty){margin-bottom:14px}
+}
+
+#lxDeskStyles .le-app .ld-skill-short{display:none}
+@container le (max-width:362px){
+  #lxDeskStyles .le-app .ld-skill-short{display:inline}
+  #lxDeskStyles .le-app .ld-skill-title{display:none}
+}
+/* Short handsets only. Keep the same live input and attachment control. */
+@media (max-height:760px) and (max-width:620px){
+  #lxDeskStyles .le-app .rt-composer:not(.ld-typing):has(textarea:placeholder-shown):not(:has(.rs-attached,[data-do="unskill"],.ld-warn:not([hidden]))) {
+    .le-context,.rt-bar>:not([data-do="add"],.rt-end),.rt-end>:not(.rt-send){display:none}
+    .lx-inner{display:flex;gap:10px;align-items:center;padding:9px 11px}
+    .rt-bar,.rt-end{display:contents}
+    .rt-bar>[data-do="add"]{order:-1}
+    textarea{flex:1;min-width:0;max-height:32px;margin:0;line-height:32px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  }
 }
 
 </style>
@@ -1432,6 +1393,7 @@ const badge=i=>'<span aria-hidden="true" class="le-fileicon" style="background:'
 Object.assign(paths,{minus:'M5 12h14',reuse:'M4 9a8.5 8.5 0 1 1 .7 7m-.8-12v5h5M12 8v4l3 2',tune:'M3 6h3m4 0h11M3 18h11m4 0h3M6 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0m8 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0',copy:'M9 8h11v13H9zM5 16H3V3h11v2'});
 paths.search='M11 3a8 8 0 1 0 0 16 8 8 0 1 0 0-16m6 14 5 5';
 const skillNames=['PPT 课件','互动课件','撰写教案','随堂练习','智能组卷','试卷改编'];
+const shortNames=['PPT','互动','教案','练习','组卷','改编'];
 const symbols=['slide','play','book','quiz','paper','edit'];
 const hues=['#3a78ed','#7358e7','#159875','#e18a19','#e96342','#477ed5'];
 Object.assign(paths,{
@@ -1847,7 +1809,7 @@ let editor=null,anchor=null,popKind='',oldTarget=null,activePick=0,resource='案
 const spark=book?'':cat;
 work.innerHTML='<div class="rt-base"><div class="le-line le-window"><span class="le-dot"></span><span class="le-dot"></span><span class="le-dot"></span>'+button('nav',ic('menu'),'','切换侧栏')+'<span class="le-route"></span><span class="lx-brand">WPS 灵犀</span><span class="le-route"></span>教学助手</div>'+
  '<div class="le-stage"><div class="le-rail">'+button('home',ic('home'),'on','回到教学首页')+button('new',ic('add'),'','新建教学任务')+'<div class="le-rule"></div>'+button('history',ic('clock'),'','查看最近任务')+spacer+'<span class="le-avatar">林</span></div>'+
- '<div class="le-main"><div class="le-heading le-line"><span class="lx-id">'+cat+'</span><h1>'+titles[0]+'</h1></div><div class="le-zone"><div class="le-homes"></div><section class="le-resources" aria-label="教学资源"><div class="le-rhead le-line"><h2>教学资源</h2><div class="le-rtabs" role="group" aria-label="教学资源类型">'+button('cases','精选案例')+button('templates','我的模板')+'</div><label class="ld-search">'+ic('search')+'<input type="search" placeholder="搜索教学资源" aria-label="搜索教学资源"></label></div><div class="ld-facet"></div><div class="ld-wall" aria-live="polite"></div></section></div><div class="rs-tray"><div class="rt-composer" role="group" aria-label="教学任务输入框"></div></div></div></div></div>'+
+ '<div class="le-main"><div class="le-heading le-line"><span class="lx-id">'+cat+'</span><h1>'+titles[0]+'</h1></div><div class="le-zone"><div class="le-homes"></div><section class="le-resources" aria-label="教学资源"><div class="le-rhead le-line"><h2>教学资源</h2><div class="le-rtabs" role="group" aria-label="教学资源类型">'+button('cases','精选案例')+button('templates','我的模板')+'</div><div class="ld-tools"><label class="ld-search">'+ic('search')+'<input type="search" placeholder="搜索教学资源" aria-label="搜索教学资源"></label>'+button('filterOpen','','ld-filter')+'</div></div><div class="ld-facet"></div><div class="ld-wall" aria-live="polite"></div></section></div><div class="rs-tray"><div class="rt-composer" role="group" aria-label="教学任务输入框"></div></div></div></div></div>'+
  '<div class="rt-notice" aria-live="polite"></div><div class="rt-overlay" hidden></div><input type="file" aria-label="选择教学材料" accept=".pptx,.ppt,.docx,.doc,.pdf,.jpg,.png" hidden>';
 const base=$('.rt-base'),layer=$('.rt-overlay'),dock=$('.rt-composer'),zone=$('.le-zone');
 $('.le-window').insertAdjacentHTML('beforeend','<div class="lx-demo"><span>交互演示</span><div class="lx-switch" role="group" aria-label="切换演示场景">'+['已有任务','首次进入'].map((s,j)=>button('view:'+j,s).replace('<button ','<button aria-pressed="'+(index===j)+'" ')).join('')+'</div>'+button('restart',ic('clock'),'lx-restart','重置演示')+'</div>');
@@ -1893,7 +1855,7 @@ function mark(i){
 }
 
  function shortTasks(){
-   return '<div><div class="le-line le-listhead"><h2>新建教学任务</h2></div><div class="le-quick">'+skillNames.map((s,k)=>'<button class="cursor-interaction" data-do="skill:'+k+'" style="--accent17:'+(book?inkPalette[k]:hues[k])+';--tint:color-mix(in srgb,'+hues[k]+' 8%,var(--paper))"><span class="le-stamp">'+(book?ic(symbols[k]):mark(k))+'</span>'+s+'</button>').join('')+'</div></div>'
+   return '<div><div class="le-line le-listhead"><h2>新建教学任务</h2></div><div class="le-quick">'+skillNames.map((s,k)=>'<button class="cursor-interaction" aria-label="'+s+'" data-do="skill:'+k+'" style="--accent17:'+(book?inkPalette[k]:hues[k])+';--tint:color-mix(in srgb,'+hues[k]+' 8%,var(--paper))"><span class="le-stamp">'+(book?ic(symbols[k]):mark(k))+'</span><span class="ld-skill-title">'+s+'</span><span class="ld-skill-short">'+shortNames[k]+'</span></button>').join('')+'</div></div>'
  }
 const caption=r=>r.task===1?'互动课件':r.task===3?'随堂练习':profiles[r.kind].kind;
 const summary=r=>{
@@ -1962,10 +1924,18 @@ const facets=[['学科','全部','语文','数学','英语','物理','历史','�
 const pressed=(cmd,t,on,cls='')=>button(cmd,t,cls).replace('<button ','<button aria-pressed="'+on+'" ');
 function facetMarkup(){
  by('cases').setAttribute('aria-pressed',String(isCases()));by('templates').setAttribute('aria-pressed',String(!isCases()));
- const group=$('.ld-facet'),count=filters.slice(1).filter(x=>x!=='不限').length;
+ const group=$('.ld-facet'),toggle=by('filterOpen');
+ toggle.hidden=!isCases();
+ if(toggle.hidden){group.replaceChildren();return}
+ const count=filters.reduce((n,v,k)=>n+(v!==facets[k][1]?1:0),0);
+ toggle.innerHTML=ic('tune')+'筛选'+(count?' · '+count:'')+ic('down');
+ toggle.setAttribute('aria-expanded',String(filterOpen));
+ toggle.title=count?'已选 '+filters.filter((v,k)=>v!==facets[k][1]).join('、'):'按学科、教材、年级、册别筛选';
+ group.classList.toggle('expanded',filterOpen);
  const line=k=>facets[k].slice(1).map((v,n)=>pressed('filter:'+k+':'+n,v,filters[k]===v)).join('');
- group.innerHTML=isCases()?'<div class="le-line ld-subjects">'+line(0)+pressed('filterOpen',ic('tune')+'筛选'+(count?' · '+count:'')+ic('down'),filterOpen,'ld-filter')+'</div>'+
- (filterOpen?'<div class="ld-filters">'+[1,2,3].map(k=>'<div class="ld-filterline"><span>'+facets[k][0]+'</span>'+line(k)+'</div>').join('')+'</div>':''):'';
+ group.innerHTML=(filterOpen?[0,1,2,3]:[0]).map(k=>
+  '<div class="ld-filterline'+(k===0?' ld-subjects':'')+'"><span>'+facets[k][0]+'</span><div>'+line(k)+'</div></div>'
+ ).join('');
 }
 function wall(){
  const cs=isCases(),data=cs?allCases:first?[]:templateCases;
@@ -2005,6 +1975,8 @@ function useCase(i){
 const marker=()=>item().text.match(/【[^】]{1,30}】/)?.[0]||'';
 function resizeText(){
  const t=$('textarea');if(!t||!t.clientWidth)return;
+ const hint=work.clientWidth<=620?'说说教学任务，或添加资料':'描述你的教学任务，或上传教材、课件、试卷等资料';
+ if(t.placeholder!==hint)t.placeholder=hint;
  t.style.height='auto';t.style.height=Math.max(32,Math.min(145,t.scrollHeight))+'px';
  t.style.overflowY=t.scrollHeight>145?'auto':'hidden';
 }
@@ -2032,7 +2004,15 @@ function trial(){
  const sub=r?.settings.subject||allCases[item().source]?.subject||'语文';
  return ({语文:['兰亭集序','古代散文阅读','琵琶行'],数学:['勾股定理','三角形全等','一次函数的图象'],地理:['气压带与风带','地球公转','地球自转'],历史:['郑和下西洋','汉代的对外交流','古代贸易'],英语:['My school','Seasons','Weather'],物理:['浮力','力与运动','电流'],生物:['细胞的结构','遗传与变异','植物细胞'],科学:['声音的传播','月相变化','光的传播']})[sub]?.[r?.kind??skillToKind[item().task]??0]||'新单元';
 }
+// Keep the attachment button still during the pointer-down / click sequence on short phones.
+dock.addEventListener('focusin',e=>{
+ if(e.target!==by('add'))dock.classList.add('ld-typing');
+});
+dock.addEventListener('focusout',e=>{
+ if(!dock.contains(e.relatedTarget))dock.classList.remove('ld-typing');
+});
 function renderDock(focus=false){
+ dock.classList.remove('ld-typing');
  updateCards();
  const d=item(),i=state.id,task=d.task;
  const option=key=>menus[key][state.options[key]];
