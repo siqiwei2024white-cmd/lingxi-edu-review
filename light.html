@@ -306,7 +306,6 @@
 #lxDeskStyles .le-app .le-rail .le-rule{width:21px;height:1px;background:var(--line);margin:4px 0}
 #lxDeskStyles .le-app .le-avatar{background:linear-gradient(140deg,#a2deff,#6688e8);width:25px;height:25px;line-height:25px;text-align:center;color:#102f62;border-radius:50%;font-size:12px;font-weight:600}
 #lxDeskStyles .le-app .le-main{flex:1;background:var(--paper);border-top:1px solid var(--line);border-left:1px solid var(--line);border-top-left-radius:13px;display:flex;flex-direction:column;position:relative;padding:0 var(--space) 20px}
-#lxDeskStyles .le-app .le-heading{height:72px;gap:16px}
 #lxDeskStyles .le-app .le-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #lxDeskStyles .le-app .le-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(116deg,light-dark(#f3f7ff,#252f46),light-dark(#dfebff,#2b3f62));border-radius:var(--r);padding:17px 0 15px 5%;height:177px;box-shadow:inset 0 0 0 1px light-dark(#5f8fe613,#ffffff0c)}
 #lxDeskStyles .le-app .le-hero.isexam{background:linear-gradient(116deg,light-dark(#fff8ef,#3d322c),light-dark(#ffead2,#4f382b));box-shadow:inset 0 0 0 1px light-dark(#f2a24819,#ffffff0c)}
@@ -356,7 +355,6 @@
 @container le (max-width:720px){
  #lxDeskStyles .le-app .le-rail{display:none}
  #lxDeskStyles .le-app .le-main{border-left:none;border-radius:0}
- #lxDeskStyles .le-app .le-heading{height:64px}
  #lxDeskStyles .le-app .le-art{width:47%}
  #lxDeskStyles .le-app .le-hero button>.li:last-child{display:none}
  #lxDeskStyles .le-app button.le-pick{gap:7px;padding:8px}
@@ -365,7 +363,6 @@
 }
 @container le (max-width:610px){
  #lxDeskStyles .le-app{--space:13px}
- #lxDeskStyles .le-app .le-heading{gap:0}
  #lxDeskStyles .le-app .le-hero{padding:12px;height:auto}
  #lxDeskStyles .le-app .le-hero h2{font-size:15px;margin:0}
  #lxDeskStyles .le-app .le-hero button{width:100%;margin-left:0;height:34px;background:var(--glass);font-size:12px;gap:6px;margin-top:4px}
@@ -400,7 +397,6 @@
 #lxDeskStyles .le-app .le-window{height:35px}
 #lxDeskStyles .le-app .le-window button{height:24px;width:24px}
 #lxDeskStyles .le-app .le-rail button:hover,#lxDeskStyles .le-app .le-window button:hover,#lxDeskStyles .le-app .le-listhead button:hover{background:var(--hover)}
-#lxDeskStyles .le-app .le-heading{flex:none;height:70px;gap:11px}
 #lxDeskStyles .le-app .le-heading h1 em{position:relative;font-style:normal;z-index:0}
 #lxDeskStyles .le-app .le-heading h1 em:after{position:absolute;content:"";left:0;right:0;bottom:0;height:7px;border-radius:57% 40% 50% 37%;background:light-dark(#bcd8ff,#325a91);transform:rotate(-2deg);z-index:-1}
 #lxDeskStyles .le-app .ld-brand{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--link);background:var(--lightblue);border-radius:7px;padding:4px 8px}
@@ -545,13 +541,11 @@
  #lxDeskStyles .le-app .le-main{border-left:0;border-radius:0}
  #lxDeskStyles .le-app .le-hero button>.li:last-child{display:none}
  #lxDeskStyles .le-app .le-hero button{width:55%}
- #lxDeskStyles .le-app .le-heading{height:60px}
  #lxDeskStyles .le-app .rt-doc .rs-keys>span{padding:2px 4px}
  #lxDeskStyles .le-app .le-hero button{font-size:13px}
 }
 @container le (max-width:610px){
  #lxDeskStyles .le-app{--space:13px}
- #lxDeskStyles .le-app .le-heading{gap:7px}
  #lxDeskStyles .le-app .le-main{height:790px;padding-bottom:10px}
  #lxDeskStyles .le-app .le-hero{height:auto;padding:10px}
  #lxDeskStyles .le-app .le-hero button{width:100%;font-size:12px}
@@ -597,7 +591,6 @@
  #lxDeskStyles .le-app .le-picker button.le-pick{padding:6px;justify-content:center}
  #lxDeskStyles .le-app .rt-composer .rt-closed{gap:6px}
  #lxDeskStyles .le-app .rt-composer .rt-bar{gap:5px}
- #lxDeskStyles .le-app .le-heading{min-height:56px}
  #lxDeskStyles .le-app .rt-panel .rt-bottom{gap:4px}
 }
 @media(pointer:coarse){
@@ -606,7 +599,6 @@
  #lxDeskStyles .le-app .rt-doc .rt-action{min-height:42px}
 }
 #lxDeskStyles .le-app .le-main{height:793px}
-#lxDeskStyles .le-app .le-heading{height:76px}
 #lxDeskStyles .le-app .lx-cat{position:relative;display:inline-block;width:44px;height:44px;flex:none;overflow:hidden;border-radius:50%;box-shadow:0 3px 18px var(--shadow)}
 #lxDeskStyles .le-app .lx-cat img{position:absolute;height:144%;width:auto;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%)}
 #lxDeskStyles .ld-answer .lx-cat{width:24px;height:24px}
@@ -639,7 +631,6 @@
  --accent-ink:light-dark(#18645d,#8ed6ca);--soft-ink:light-dark(#e9f2ef,#2a4946);
  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;
 }
-#lxDeskStyles .book .le-heading{height:82px}
 #lxDeskStyles .book .le-heading h1{color:var(--ink)}
 #lxDeskStyles .le-app .lx-id{display:flex;align-items:center}
 #lxDeskStyles .book .le-listhead button{color:var(--sub)}
@@ -692,7 +683,6 @@
 #lxDeskStyles .le-app .lx-receipt{font-size:12px;color:var(--accent-ink,var(--blue));font-weight:500;margin-inline:10px}
 @container le (max-width:850px){
  #lxDeskStyles .le-app .rs-tray{width:100%}
- #lxDeskStyles .le-app .le-heading{height:67px}
 }
 @container le (max-width:680px){
  #lxDeskStyles .le-app .ld-start{min-height:210px;padding:20px}
@@ -705,7 +695,6 @@
  #lxDeskStyles .le-app .ld-single .le-cover{width:118px}
 }
 @container le (max-width:590px){
- #lxDeskStyles .le-app .le-heading{height:auto;min-height:65px;gap:6px;padding:10px 0}
  #lxDeskStyles .le-app .rt-composer .ld-allow span{display:none}
  #lxDeskStyles .le-app .rt-composer .ld-allow .li:last-child{display:none}
  #lxDeskStyles .le-app .lx-inner{padding:9px}
@@ -739,7 +728,6 @@
 @media (prefers-reduced-motion:reduce){#lxDeskStyles .le-app *{animation:none!important;transition:none!important}}
 @container le (min-width:681px){
  #lxDeskStyles .le-app .le-main{height:831px}
- #lxDeskStyles .le-app .le-heading{height:71px}
  #lxDeskStyles .le-app .ld-start{min-height:225px;padding-block:18px}
  #lxDeskStyles .le-app .ld-single{min-height:191px}
  #lxDeskStyles .le-app .ld-single .le-cover{width:clamp(148px,22cqw,221px)}
@@ -760,7 +748,6 @@
   padding-bottom:var(--end-space);scroll-padding-bottom:var(--end-space);
 }
 #lxDeskStyles .le-app .rt-panel{max-height:calc(100dvh - 40px)}
-#lxDeskStyles .le-app .le-heading{height:clamp(74px,10vh,98px)}
 #lxDeskStyles .le-app .rs-tray{
   position:absolute;z-index:2;inset-inline:0;bottom:var(--dock-inset);
   width:min(800px,calc(100% - 2 * var(--space)));margin:0 auto;
@@ -790,7 +777,7 @@
 #lxDeskStyles .book .le-quick .le-stamp::before{content:"";position:absolute;width:20px;height:18px;left:-2px;bottom:2px;background:currentColor;opacity:.1;border-radius:43% 52% 39% 51%;transform:rotate(-16deg);z-index:-1}
 #lxDeskStyles .book .le-quick button:hover .le-stamp{transform:translateY(-2px)}
 #lxDeskStyles .bright{--press:#4369ce;--blue:#3457b9;--link:#3457b9;--ink:#202937;--sub:#666e7e;--tile:#f5f8fd;--lightblue:#edf3ff;--shell:#f6f7fa;--r:13px}
-#lxDeskStyles .bright .lx-cat{box-shadow:none;border-radius:0}
+#lxDeskStyles .bright .lx-cat{box-shadow:none;border-radius:50%}
 #lxDeskStyles .bright .le-quick button:hover{background:#eef2fa}
 #lxDeskStyles .bright .le-quick button .le-stamp svg{width:100%;height:100%}
 #lxDeskStyles .bright .le-quick button:hover .le-stamp{transform:translateY(-2px) rotate(-5deg)}
@@ -850,7 +837,6 @@
 @container le (max-width:720px){
  #lxDeskStyles .le-app .le-window>button[data-do=nav],#lxDeskStyles .le-window .le-dot,#lxDeskStyles .le-window .le-route,#lxDeskStyles .le-window .lx-brand,#lxDeskStyles .le-app .lx-demo>span{display:none}
  #lxDeskStyles .le-app .le-window{padding-inline:14px 8px}
- #lxDeskStyles .le-app .le-heading{min-height:58px;height:auto;padding:12px 0;gap:6px}
  #lxDeskStyles .le-app .le-main{--dock-inset:max(12px,env(safe-area-inset-bottom))}
  #lxDeskStyles .le-app .lx-switch button{font-size:12px;padding-inline:9px}
  #lxDeskStyles .le-app .lx-demo{gap:5px}
@@ -885,7 +871,6 @@
  #lxDeskStyles .le-app .le-splash>button{width:30%}
 }
 @media (max-height:735px){
- #lxDeskStyles .le-app .le-heading{height:60px}
  #lxDeskStyles .le-app .le-main{--dock-inset:max(12px,env(safe-area-inset-bottom))}
 }
 #lxDeskStyles .le-app .le-window .lx-restart{display:inline-flex;width:26px}
@@ -916,7 +901,6 @@
  #lxDeskStyles .le-app .ld-single>div{min-width:0}
 }
 @media (max-height:880px) and (min-width:1001px){
- #lxDeskStyles .le-app .le-heading{height:74px}
  #lxDeskStyles .le-app .le-feature{padding:18px 20px}
  #lxDeskStyles .le-app .le-splash>button{max-width:min(354px,45vh)}
 }
@@ -1024,9 +1008,6 @@
   #lxDeskStyles .le-app .rt-panel .rt-bottom{bottom:-12px;padding:10px 0 12px;margin-bottom:-12px}
   #lxDeskStyles .le-app .rt-panel .rs-group{margin-top:9px;padding-top:8px}
 }
-@container le (min-width:591px) and (max-width:720px){
-  #lxDeskStyles .le-app .le-heading{min-height:68px}
-}
 #lxDeskStyles .le-app .le-feature .rt-actions button,#lxDeskStyles .le-app .rt-panel .rt-btn{font-weight:500}
 #lxDeskStyles .le-app .ld-start h2{font-size:22px;font-weight:600;line-height:1.4}
 #lxDeskStyles .le-app.book .ld-start h2{font-size:24px;font-weight:650}
@@ -1099,24 +1080,46 @@
   #lxDeskStyles .le-app .le-picker button.le-pick{background:var(--surface);border-radius:8px}
   #lxDeskStyles .le-app .le-picker button.le-pick[aria-pressed=true]{background:var(--pick-paper)}
 }
+/* Give the greeting equal top and bottom space, independently of the first module. */
+#lxDeskStyles .le-app{
+  --greeting-height:clamp(88px,12dvh,110px);
+}
+#lxDeskStyles .le-app .le-heading{
+  gap:14px;min-height:var(--greeting-height);height:auto;flex:none;padding-block:18px;
+}
+#lxDeskStyles .le-app .le-heading h1{margin:0}
+@container le (max-width:850px){
+  #lxDeskStyles .le-app .le-heading{min-height:84px;gap:12px;padding-block:20px}
+  #lxDeskStyles .le-app .lx-cat{width:37px;height:37px}
+}
+@container le (max-width:620px){
+  #lxDeskStyles .le-app .le-heading{min-height:76px;gap:8px;padding-block:18px}
+  #lxDeskStyles .le-app .lx-cat{width:32px;height:32px}
+}
+@container le (max-width:370px){
+  #lxDeskStyles .le-app .le-heading{min-height:70px;gap:5px}
+  #lxDeskStyles .le-app .lx-cat{width:24px;height:24px}
+}
 /* Keep the floating composer and task preview usable on laptops. */
 @media (min-width:721px) and (max-height:820px){
   #lxDeskStyles .le-app .le-main{--dock-inset:max(14px,env(safe-area-inset-bottom))}
   #lxDeskStyles .le-app .rs-tray .lx-inner{padding:10px 13px 8px}
   #lxDeskStyles .le-app .rs-tray .lx-inner textarea{margin-bottom:6px}
   #lxDeskStyles .le-app .rs-tray .le-context{min-height:32px}
-  #lxDeskStyles .le-app .le-heading{height:60px}
-  #lxDeskStyles .le-app .le-shelf{min-height:clamp(212px,min(31.8cqw,100dvh - 483px),302px)}
-  #lxDeskStyles .le-app .le-feature{padding:15px 18px;gap:12px}
-  #lxDeskStyles .le-app .le-pick .le-cover{max-width:clamp(76px,calc(55dvh - 303px),112px)}
-  #lxDeskStyles .le-app .le-splash>button{max-width:clamp(226px,calc((100dvh - 563px) * 1.77),350px)}
+  #lxDeskStyles .le-app .le-shelf{min-height:clamp(209px,min(31.8cqw,100dvh - 423px - var(--greeting-height)),302px)}
+  #lxDeskStyles .le-app .le-feature{padding:13px 18px;gap:12px}
+  #lxDeskStyles .le-app button.le-pick{padding:7px 13px}
+  #lxDeskStyles .le-app .le-pick .le-cover{max-width:clamp(72px,calc(50dvh - 280px),112px)}
+  #lxDeskStyles .le-app .le-splash>button{max-width:clamp(214px,calc((100dvh - 500px - var(--greeting-height)) * 1.77),350px)}
 }
 @media (min-width:1001px) and (max-height:785px){
-  #lxDeskStyles .le-app{--space:max(4.8cqw,calc((100cqw - max(994px,147dvh)) / 2))}
+  #lxDeskStyles .le-app{--space:max(4.8cqw,calc((100cqw - max(980px,139dvh)) / 2))}
 }
-@media (min-width:721px) and (min-height:820.01px) and (max-height:910px){
-  #lxDeskStyles .le-app .le-heading{height:clamp(66px,20dvh - 99px,81px)}
-  #lxDeskStyles .le-app .le-shelf{min-height:clamp(232px,min(31.8cqw,37.8dvh),342px)}
+@media (min-width:721px) and (min-height:820.01px) and (max-height:960px){
+  #lxDeskStyles .le-app .le-shelf{min-height:clamp(275px,min(31.8cqw,50dvh - 126px),342px)}
+  #lxDeskStyles .le-app .le-feature{padding:17px 20px;gap:13px}
+  #lxDeskStyles .le-app .le-splash>button{max-width:clamp(318px,90dvh - 408px,354px)}
+  #lxDeskStyles .le-app button.le-pick{padding:9px 14px}
 }
 
 /* Section layout, shared by the two teaching themes. */
@@ -1185,7 +1188,7 @@
 }
 #lxDeskStyles .le-app .ld-facet:not(.expanded) .ld-subjects span{display:none}
 /* Keep the filter control in reach when the floating composer would cover the subject row. */
-@media (max-height:952px){
+@media (max-height:968px){
   #lxDeskStyles .le-app .ld-facet:not(.expanded){display:none}
 }
 #lxDeskStyles .le-app .ld-wall{padding-top:0}
@@ -1387,7 +1390,7 @@ const clean=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceA
 const button=(action,html,cls='',label='')=>'<button type="button" class="cursor-interaction '+cls+'" data-do="'+action+'" '+(label?'aria-label="'+clean(label)+'"':'')+'>'+html+'</button>';
 const spacer='<span class="le-grow"></span>';
 let seq=0;
-function art(name){const id='lxED17'+(++seq);return root.querySelector('#edu-'+name).innerHTML.replace(/LXfn|lxA|lxB|LXref/g,id)}
+function art(name){const id='lxED17'+(++seq);return root.querySelector('#edu-'+name).innerHTML.replace(/LXfn|lxA|lxB|lxRoll|LXref/g,id)}
 const badge=i=>'<span aria-hidden="true" class="le-fileicon" style="background:'+(i===0?'#ed653f':'#387bea')+'">'+(i===0?'P':'W')+'</span>';
 
 Object.assign(paths,{minus:'M5 12h14',reuse:'M4 9a8.5 8.5 0 1 1 .7 7m-.8-12v5h5M12 8v4l3 2',tune:'M3 6h3m4 0h11M3 18h11m4 0h3M6 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0m8 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0',copy:'M9 8h11v13H9zM5 16H3V3h11v2'});
@@ -1738,8 +1741,9 @@ const prefills=[
 const titles=['老师，今天有什么教学工作需要帮忙？','老师，今天备课，还是出题？','老师，今天从哪份教学资料开始？'];
 const cat=root.querySelector('#edu-cat').innerHTML;
 const kindToSkill=[0,4,2],skillToKind=[0,0,2,1,1,1];
+const taskFirst=document.documentElement.dataset.layout==='tasks';
 const lightStyle=document.documentElement.dataset.style==='light'||new URLSearchParams(location.search).get('style')==='light'||location.pathname.includes('/light');
-document.title='灵犀教学助手 · '+(lightStyle?'轻彩风':'书卷风');
+document.title='灵犀教学助手 · '+(lightStyle?'轻彩风':'书卷风')+(taskFirst?' · 任务在前':'');
 const views=[...root.querySelectorAll('#edViews>section')].filter((view,i)=>{
  if((i%2===1)!==lightStyle){view.remove();return false}
  view.hidden=i>=2;
@@ -1761,6 +1765,20 @@ const profiles=[
  {title:'古诗文阅读单元检测',kind:'试卷',verb:'沿用出卷设置',icon:'paper',time:'昨天 16:08',params:{minutes:60,q0:8,s0:24,q1:6,s1:12,q2:4,s2:64,level:'中等',answers:'答案解析及细目表',layout:'A4 单栏'}},
  {title:'登高 · 教学设计',kind:'教案',verb:'沿用教案格式',icon:'book',time:'周一 15:20',params:{depth:'详案',periods:1,layout:'三栏教案',sequence:'导入 → 探究 → 小结',lesson:'新授课',reflection:'保留反思栏',homework:'分层作业'}}
 ];
+// The light task-first demo uses the original math sample files.
+const mathSamples=taskFirst&&!book;
+if(mathSamples){
+ const math={grade:'八年级',subject:'数学',book:'人教版'};
+ const samples=[
+  ['一次函数的概念','昨天 16:42',{style:'蓝白几何',sequence:'导入 → 例题 → 练习'}],
+  ['一次函数检测 · A 卷','昨天 10:15',{minutes:45,q0:6,s0:24,q1:4,s1:16,q2:3,s2:60}],
+  ['正比例函数','周五 14:20',{}]
+ ];
+ samples.forEach(([title,time,params],i)=>{
+  profiles[i].title=title;profiles[i].time=time;
+  Object.assign(profiles[i].params,math,params);
+ });
+}
 const types=['选择题','填空题','解答题'];
 const defaults=profiles.map(p=>({grade:'高一',subject:'语文',book:'统编版',minutes:45,...p.params}));
 const baseSettings=defaults.map(s=>({...s}));
@@ -1835,6 +1853,7 @@ const topicText=v=>String(v||'').replace(/[<>&"']/g,'').trim().slice(0,30);
 const rtitle=n=>n===-2?'示例 · '+profiles[0].title:rec(n).name;
 const cover=n=>{
  const r=rec(n),kind=r.kind,s=r.settings;
+ if(mathSamples&&r.sample)return '<span class="le-cover">'+art(['math-cover','math-exam','math-plan'][kind])+'</span>';
  let svg=printed(kind,r.sample?'':r.name,r.sample?'':course(s)+'　'+(kind===1?scoreline(s):s.book));
  if(!r.sample&&kind===0&&s.style!=='水墨山水'){
   svg='<svg viewBox="0 0 640 360" aria-hidden="true"><rect width="640" height="360" fill="#e1ecfc"/><circle cx="564" cy="140" r="172" fill="#c0d6ee"/><path d="M300 360 503 112 640 253V360Z" fill="#6198ce"/><path d="m345 360 208-198 87 99v99Z" fill="#366faa"/><text x="44" y="122" font-size="21" fill="#295786">'+course(s)+'</text><text x="42" y="200" font-size="'+Math.min(46,349/Math.min(11,r.name.length))+'" font-weight="650" fill="#1f4576">'+clean(r.name.slice(0,11))+'</text></svg>';
@@ -1879,7 +1898,7 @@ function shelf(){
  '<div class="le-picker" role="group" aria-label="切换最近任务" style="grid-template-rows:repeat('+list.length+',1fr)">'+list.map((x,j)=>pressed('pick:'+j,cover(j)+'<span><strong>'+clean(x.name)+'</strong><span class="le-meta">'+caption(x)+' · '+displayTime(x)+'</span></span>',j===n,'le-pick')).join('')+'</div></div>';
 }
 function coldStart(){
- const stack=(book?'<span class="le-cover">'+printed(2)+'</span>':'')+'<span class="le-cover">'+printed(1)+'</span>'+cover(-2);
+ const stack=mathSamples?'<span class="le-cover">'+art('math-exam')+'</span>'+cover(-2):(book?'<span class="le-cover">'+printed(2)+'</span>':'')+'<span class="le-cover">'+printed(1)+'</span>'+cover(-2);
  return '<div class="ld-start"><div><h2>用手头的资料，备一节新课</h2><p>选一份用惯的课件、教案或试卷。换个课题，保留熟悉的结构和版式。</p><div class="ld-upload">'+btn('import',ic('upload')+'选择已有资料',true)+btn('demo','试用示例课件'+ic('right'))+'</div></div><div class="ld-files" aria-hidden="true">'+stack+'</div></div>';
 }
 function updateCards(){
@@ -1889,12 +1908,35 @@ function updateCards(){
   node.querySelector('.rt-action').innerHTML=selected?ic('ok')+'已引用 · 继续填写':ic('copy')+action(r);
  });
 }
+function taskGroups(){
+ const groups=['备课教学','出题组卷'].map((title,g)=>{
+  const links=[0,1,2].map(offset=>{
+   const skill=g*3+offset;
+   return button('skill:'+skill,ic(symbols[skill])+skillNames[skill]+ic('right'),'tf-entry');
+  }).join('');
+  return '<section class="tf-group" aria-label="'+title+'"><h2>'+title+'</h2>'+
+    '<div class="tf-figure" aria-hidden="true">'+art(g?'exam-art':'teach-art')+'</div>'+links+'</section>';
+ });
+ return '<div class="tf-groups">'+groups.join('')+'</div>';
+}
+function recentCards(list){
+ const cards=list.map((r,n)=>{
+  const s=r.settings;
+  const detail=r.task===1?s.minutes+' 分钟':[s.pages+' 页',sum(s,'q')+' 题',s.layout][r.kind];
+  const meta=[caption(r),detail,displayTime(r)].join(' · ');
+  return '<article class="tf-card'+(r.kind?' tf-paper':'')+'" data-id="'+n+'">'+
+    button('preview:'+n,cover(n)+'<span class="tf-label">'+badge(r.kind)+'<strong>'+clean(r.name)+'</strong></span>'+
+      '<span class="tf-meta">'+clean(meta)+'</span>','tf-document','预览'+r.name)+
+    '<div class="tf-actions">'+useBtn(n)+button('preview:'+n,'预览原件'+ic('open'),'tf-preview')+'</div></article>';
+ });
+ return '<div class="tf-cards">'+cards.join('')+'</div>';
+}
 function homes(){
  const list=state.records.slice(0,3);
  const heading='<div class="le-line le-listhead"><h2>最近任务'+(notice?'<span class="lx-receipt">'+notice+'</span>':'')+'</h2>'+button('history','查看全部'+ic('right'))+'</div>';
- const recent=list.length>1?shelf():list.length===1?single(0):'';
+ const recent=taskFirst?recentCards(list):list.length>1?shelf():list.length===1?single(0):'';
  const upper=list.length?'<section aria-label="最近任务" class="'+(notice?'new-record':'')+'">'+heading+recent+'</section>':coldStart();
- $('.le-homes').innerHTML=upper+shortTasks();
+ $('.le-homes').innerHTML=taskFirst?taskGroups()+upper:upper+shortTasks();
  by('history').hidden=!list.length;updateCards();
 }
 function history(){
@@ -1975,7 +2017,7 @@ function useCase(i){
 const marker=()=>item().text.match(/【[^】]{1,30}】/)?.[0]||'';
 function resizeText(){
  const t=$('textarea');if(!t||!t.clientWidth)return;
- const hint=work.clientWidth<=620?'说说教学任务，或添加资料':'描述你的教学任务，或上传教材、课件、试卷等资料';
+ const hint=work.clientWidth<=620||(taskFirst&&work.clientWidth<=1000)?'说说教学任务，或添加资料':'描述你的教学任务，或上传教材、课件、试卷等资料';
  if(t.placeholder!==hint)t.placeholder=hint;
  t.style.height='auto';t.style.height=Math.max(32,Math.min(145,t.scrollHeight))+'px';
  t.style.overflowY=t.scrollHeight>145?'auto':'hidden';
@@ -2001,7 +2043,7 @@ function trial(){
  if(r?.name==='琵琶行')return '短歌行';
  if(r?.task===1)return '意象连线';
  if(r?.task===3)return '文言虚词';
- const sub=r?.settings.subject||allCases[item().source]?.subject||'语文';
+ const sub=r?.settings.subject||allCases[item().source]?.subject||baseSettings[0].subject;
  return ({语文:['兰亭集序','古代散文阅读','琵琶行'],数学:['勾股定理','三角形全等','一次函数的图象'],地理:['气压带与风带','地球公转','地球自转'],历史:['郑和下西洋','汉代的对外交流','古代贸易'],英语:['My school','Seasons','Weather'],物理:['浮力','力与运动','电流'],生物:['细胞的结构','遗传与变异','植物细胞'],科学:['声音的传播','月相变化','光的传播']})[sub]?.[r?.kind??skillToKind[item().task]??0]||'新单元';
 }
 // Keep the attachment button still during the pointer-down / click sequence on short phones.
@@ -2229,7 +2271,10 @@ function topicFor(d){
 function firstAsk(){
  const d=item(),c=allCases[d.source],t=d.text;
  const k=skillToKind[d.task]??(/组卷|试卷|试题|考查|出题/.test(t)?1:/教案|教学设计/.test(t)?2:0);
- const s={...baseSettings[k]};if(c?.subject&&c.subject!=='语文'&&k===0){s.style='蓝白几何';s.sequence='导入 → 探究 → 小结'}
+ const s={...baseSettings[k]};if(c?.subject&&k===0){
+  s.style=c.subject==='语文'?'水墨山水':'蓝白几何';
+  s.sequence=c.subject==='语文'?'诵读 → 研读 → 赏析':'导入 → 探究 → 小结';
+ }
  for(const key of ['grade','subject','book']){
   s[key]=opts[key].find(option=>t.includes(option))||c?.[key]||s[key];
  }
